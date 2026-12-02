@@ -203,3 +203,4 @@
 .scene svg{width:86%}
 .scene:last-child svg{width:86%}
 .uc.fit-test{border:1px solid var(--line);box-shadow:var(--soft);border-radius:20px}
+.mock .pstage{min-height:0;padding:18px 0 6px}.mock .pbox{width:100%}.whyx .pstage{min-height:0}

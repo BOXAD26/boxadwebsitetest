@@ -21,7 +21,7 @@ document.querySelectorAll('form[data-subject]').forEach(function(f){
   f.addEventListener('submit',function(e){
     e.preventDefault();
     var thanks=f.querySelector('.thanks'),btn=f.querySelector('button[type=submit]');
-    function done(msg,bad){if(thanks){if(msg)thanks.textContent=msg;thanks.hidden=false;thanks.setAttribute('role','status');thanks.dataset.state=bad?'error':'ok'}}
+    function done(msg,bad){if(thanks){if(msg&&!(msg===MSG.ok&&thanks.dataset.keep))thanks.textContent=msg;thanks.hidden=false;thanks.setAttribute('role','status');thanks.dataset.state=bad?'error':'ok'}}
     if(trap.value){done(MSG.ok);return}
     if(FORM_ENDPOINT){
       var fd=new FormData(f);fd.delete('_gotcha');
@@ -66,5 +66,11 @@ function count(path,title,isEvent){
 count(location.pathname,document.title,false);
 /* a sent form counts as "sito-richiesta-<page>" (the form itself still goes only to Formspree) */
 document.querySelectorAll('form[data-subject]').forEach(function(f){
-  f.addEventListener('submit',function(){count('sito-richiesta-'+(location.pathname.replace(/^\/|\.html$/g,'').replace(/\//g,'-')||'home'),f.dataset.subject,true)});
+  f.addEventListener('submit',function(){if(f.dataset.trackForm){count('sito-richiesta-'+f.dataset.trackForm,f.dataset.subject,true);return}count('sito-richiesta-'+(location.pathname.replace(/^\/|\.html$/g,'').replace(/\//g,'-')||'home'),f.dataset.subject,true)});
+});
+/* CLICKS. Each tap on a button or tracked link counts as "clic-<name>" (aggregate only, no cookies): shows where visitors drop off. */
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('[data-track],a.btn');if(!a)return;
+  var page=location.pathname.replace(/^\/|\.html$/g,'').replace(/\//g,'-')||'home';
+  count('clic-'+(a.dataset.track||page+'-'+(a.getAttribute('href')||'').replace(/[^a-z0-9]+/gi,'-').replace(/^-|-$/g,'')),a.textContent.trim().slice(0,60),true);
 });

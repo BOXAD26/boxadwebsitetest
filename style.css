@@ -643,3 +643,40 @@ details:last-of-type{border-bottom:1px solid rgba(26,23,20,.3)}
 @media (max-width:520px){.rv-grid{grid-template-columns:1fr}}
 /* Positioning line (28 Oct 2026): "ads that arrive with the pizza, not that interrupt" */
 .hero p.pos{font-family:"Archivo Black","Arial Black",sans-serif;font-size:1.25rem;line-height:1.25;margin:0 0 12px;color:var(--tomato)}
+/* === Conversion redesign (Dec 2026): proof strip, zone, quick preview form, quiet pizzeria line === */
+.hero .reass,.reass{font-family:"DM Mono",ui-monospace,monospace;font-size:.86rem;margin:14px 0 0;opacity:.8}
+.qf-warm{font-size:.95rem;margin:14px 0 0}
+.qf-warm a{font-weight:700;color:var(--ink);text-decoration-color:var(--tomato);text-underline-offset:3px;text-decoration-thickness:2px}
+.hero-warm{margin-top:22px}
+.proof{background:var(--ink);color:var(--flour)}
+.proof ul{list-style:none;margin:0;padding:26px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.proof li{display:flex;gap:12px;align-items:flex-start}
+.proof strong{display:block;font-size:.98rem;line-height:1.25}
+.proof small{display:block;opacity:.75;font-size:.84rem;margin-top:3px}
+@media(max-width:900px){.proof ul{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.proof ul{grid-template-columns:1fr;gap:16px;padding:22px 0}}
+.zone{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding-top:72px}
+.zone h2{font-size:clamp(1.8rem,4vw,2.7rem);margin-bottom:12px}
+.zone .lead{margin:0}
+.zone-card{background:#fff;border:2px solid var(--ink);border-radius:20px;padding:10px 24px 18px}
+.zone-card ul{list-style:none;margin:0;padding:0}
+.zone-card li{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid rgba(26,23,20,.15);font-weight:600}
+.zone-card b{font-family:"DM Mono",ui-monospace,monospace;font-weight:500;font-size:.8rem;color:var(--flour);background:var(--basil);padding:4px 10px;border-radius:999px;white-space:nowrap}
+.zone-card p{font-size:.82rem;margin:12px 0 0;opacity:.7}
+@media(max-width:860px){.zone{grid-template-columns:1fr;gap:28px}}
+.qf-sec{background:var(--tomato);border-top:2px solid var(--ink)}
+.qf{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding-top:72px;padding-bottom:72px}
+.qf h2{font-size:clamp(1.9rem,4.4vw,3rem);margin-bottom:14px}
+.qf h2 .dot{color:var(--flour)}
+.qf .lead{margin:0 0 18px;max-width:30em}
+.qf-pts{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-weight:600}
+.qf-pts li{display:flex;gap:10px;align-items:center}
+.qf-pts .ic{width:22px;height:22px;flex:none}
+.qf-form{background:var(--flour);border:2px solid var(--ink);border-radius:22px;padding:28px;gap:16px;max-width:none;box-shadow:8px 8px 0 var(--ink)}
+.qf-form .btn{width:100%;text-align:center;cursor:pointer}
+.qf-form .consent{margin:0}
+.qf-form .qf-warm{margin:2px 0 0;text-align:center}
+@media(max-width:860px){.qf{grid-template-columns:1fr;gap:28px;padding-top:56px;padding-bottom:56px}.qf-form{padding:22px;box-shadow:5px 5px 0 var(--ink)}}
+.quiet{border-top:2px solid var(--ink)}
+.quiet p{margin:0;padding:26px 0;font-size:1rem}
+.quiet a{font-weight:700;color:var(--ink)}

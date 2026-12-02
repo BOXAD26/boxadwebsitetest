@@ -177,3 +177,28 @@
 .box3d .lid{border:0;padding:0;aspect-ratio:auto;height:auto;box-shadow:inset 0 0 0 1px rgba(26,23,20,.08);border-radius:6px;background:#fbf8f2;display:block}
 .box3d .qr{border:0;padding:3px;border-radius:3px;text-align:left;box-shadow:0 0 0 1px rgba(26,23,20,.15)}
 .h3.on-dark header{background:rgba(26,23,20,.96)}
+/* v3.1: shared pizza box in hero and builder */
+.builder .pstage{min-height:480px;background:radial-gradient(60% 55% at 50% 45%,#fff,#f3ede2);border-radius:24px}
+.x-hero .pstage{min-height:480px}
+.x-hero .pshadow{background:radial-gradient(closest-side,rgba(0,0,0,.85),rgba(0,0,0,.35) 60%,transparent)}
+.bsw button,.bsw button[aria-pressed="true"]{transform:none;transition:box-shadow .2s}
+.bsw button[aria-pressed="true"]{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--ink)}
+.bchips button{transition:background .2s,color .2s,border-color .2s}
+@media(max-width:900px){.builder .pstage,.x-hero .pstage{min-height:360px}}
+/* subpages in the home style */
+.x-sub{min-height:auto}
+.x-sub .wrap{padding-top:72px;padding-bottom:88px}
+.x-sub .big{font-size:clamp(2.3rem,5.2vw,4.4rem)}
+.hero-vis{position:relative}
+.pbadge{position:absolute;right:6%;top:6%;width:104px;height:104px;border-radius:50%;background:var(--tomato);color:var(--ink);display:grid;place-content:center;text-align:center;transform:rotate(-8deg);box-shadow:0 18px 40px -16px rgba(0,0,0,.6)}
+.pbadge b{font-family:"Archivo Black",sans-serif;font-size:2rem;line-height:1}
+.pbadge span{font-weight:700;font-size:.85rem}
+.hsub .band h2,.hsub .vs h2{font-family:"Archivo Black",sans-serif;font-size:clamp(2rem,4.4vw,3.2rem);letter-spacing:-.02em}
+.hsub .band{padding:110px 0}
+.mock .pstage{min-height:250px}.mock .pbox{--s:min(52vw,210px)}
+.whyx .pstage{min-height:300px}.whyx .pbox{--s:min(60vw,250px)}
+.x-next{border-top:1px solid var(--line)}
+.x-next .paths{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.x-next .paths{grid-template-columns:1fr}}
+.scene svg{width:86%}
+.scene:last-child svg{width:94%;max-height:88%}

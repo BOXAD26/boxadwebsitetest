@@ -204,3 +204,14 @@
 .scene:last-child svg{width:86%}
 .uc.fit-test{border:1px solid var(--line);box-shadow:var(--soft);border-radius:20px}
 .mock .pstage{min-height:0;padding:18px 0 6px}.mock .pbox{width:100%}.whyx .pstage{min-height:0}
+/* comparison table: cards on phones instead of sideways scrolling */
+@media (max-width:640px){.h3 .tbl{overflow:visible}.h3 .mx{min-width:0;border-spacing:0}.h3 .mx thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.h3 .mx,.h3 .mx tbody,.h3 .mx tr,.h3 .mx td{display:block}
+.h3 .mx tr{display:grid;grid-template-columns:repeat(3,1fr);gap:8px 10px;background:#fff;border:1px solid var(--line,rgba(26,23,20,.14));border-radius:16px;padding:14px 16px;margin:0 0 10px}
+.h3 .mx tr.us{background:var(--ink);color:var(--flour);border-color:var(--ink)}
+.h3 .mx td,.h3 .mx td:first-child,.h3 .mx td:last-child{border:0;border-radius:0;padding:0;background:none}
+.h3 .mx td:first-child{grid-column:1/-1;font-size:1.02rem}
+.h3 .mx td:nth-child(2){grid-column:1/-1}
+.h3 .mx td[data-l]:not(:nth-child(2)){display:flex;align-items:center;gap:6px;font-size:.78rem}
+.h3 .mx td[data-l]:not(:nth-child(2))::before{content:attr(data-l);order:2;opacity:.75}
+.h3 .mx td[data-l]:not(:nth-child(2)) .sym{width:20px;height:20px;flex:none}}

@@ -41,4 +41,6 @@ if(bx){var box=bx.querySelector('.pbox'),inp=bx.querySelector('#b-name'),on=bx.q
   bx.querySelector('[data-go]').addEventListener('click',function(){var f=document.querySelector('#anteprima input[name="Azienda"],#anteprima input[name="Business"]');if(f&&inp.value.trim())f.value=inp.value.trim()});
   setTimeout(function(){upd(true)},0)}
 
+/* phone menu closes after a tap (same-page jumps) */
+document.querySelectorAll(".mnav a").forEach(function(a){a.addEventListener("click",function(){var d=a.closest("details");if(d)d.open=false})});
 })();

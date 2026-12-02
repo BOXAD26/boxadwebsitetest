@@ -215,3 +215,10 @@
 .h3 .mx td[data-l]:not(:nth-child(2)){display:flex;align-items:center;gap:6px;font-size:.78rem}
 .h3 .mx td[data-l]:not(:nth-child(2))::before{content:attr(data-l);order:2;opacity:.75}
 .h3 .mx td[data-l]:not(:nth-child(2)) .sym{width:20px;height:20px;flex:none}}
+/* phone menu: always readable (ink on flour), even when the header is over a dark section */
+.h3 header .mnav div{border:1px solid rgba(26,23,20,.14);box-shadow:0 18px 40px rgba(26,23,20,.22);min-width:220px;padding:10px 18px 16px}
+.h3 header nav .mnav div a,.h3.on-dark header nav .mnav div a{color:var(--ink)}
+.h3 header .mnav div a+a{border-top:1px solid rgba(26,23,20,.08)}
+.h3 header nav .mnav div a:last-child{margin-top:8px;border:0;background:var(--tomato);color:#fff;border-radius:999px;text-align:center;padding:12px 16px}
+.h3 header nav .mnav div a:last-child strong{color:#fff!important}
+html{scroll-padding-top:84px}

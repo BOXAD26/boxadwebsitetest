@@ -643,3 +643,111 @@ details:last-of-type{border-bottom:1px solid rgba(26,23,20,.3)}
 @media (max-width:520px){.rv-grid{grid-template-columns:1fr}}
 /* Positioning line (28 Oct 2026): "ads that arrive with the pizza, not that interrupt" */
 .hero p.pos{font-family:"Archivo Black","Arial Black",sans-serif;font-size:1.25rem;line-height:1.25;margin:0 0 12px;color:var(--tomato)}
+/* === Conversion redesign (Dec 2026): proof strip, zone, quick preview form, quiet pizzeria line === */
+.hero .reass,.reass{font-family:"DM Mono",ui-monospace,monospace;font-size:.86rem;margin:14px 0 0;opacity:.8}
+.qf-warm{font-size:.95rem;margin:14px 0 0}
+.qf-warm a{font-weight:700;color:var(--ink);text-decoration-color:var(--tomato);text-underline-offset:3px;text-decoration-thickness:2px}
+.hero-warm{margin-top:22px}
+.proof{background:var(--ink);color:var(--flour)}
+.proof ul{list-style:none;margin:0;padding:26px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.proof li{display:flex;gap:12px;align-items:flex-start}
+.proof strong{display:block;font-size:.98rem;line-height:1.25}
+.proof small{display:block;opacity:.75;font-size:.84rem;margin-top:3px}
+@media(max-width:900px){.proof ul{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.proof ul{grid-template-columns:1fr;gap:16px;padding:22px 0}}
+.zone{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding-top:72px}
+.zone h2{font-size:clamp(1.8rem,4vw,2.7rem);margin-bottom:12px}
+.zone .lead{margin:0}
+.zone-card{background:#fff;border:2px solid var(--ink);border-radius:20px;padding:10px 24px 18px}
+.zone-card ul{list-style:none;margin:0;padding:0}
+.zone-card li{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid rgba(26,23,20,.15);font-weight:600}
+.zone-card b{font-family:"DM Mono",ui-monospace,monospace;font-weight:500;font-size:.8rem;color:var(--flour);background:var(--basil);padding:4px 10px;border-radius:999px;white-space:nowrap}
+.zone-card p{font-size:.82rem;margin:12px 0 0;opacity:.7}
+@media(max-width:860px){.zone{grid-template-columns:1fr;gap:28px}}
+.qf-sec{background:var(--tomato);border-top:2px solid var(--ink)}
+.qf{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding-top:72px;padding-bottom:72px}
+.qf h2{font-size:clamp(1.9rem,4.4vw,3rem);margin-bottom:14px}
+.qf h2 .dot{color:var(--flour)}
+.qf .lead{margin:0 0 18px;max-width:30em}
+.qf-pts{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-weight:600}
+.qf-pts li{display:flex;gap:10px;align-items:center}
+.qf-pts .ic{width:22px;height:22px;flex:none}
+.qf-form{background:var(--flour);border:2px solid var(--ink);border-radius:22px;padding:28px;gap:16px;max-width:none;box-shadow:8px 8px 0 var(--ink)}
+.qf-form .btn{width:100%;text-align:center;cursor:pointer}
+.qf-form .consent{margin:0}
+.qf-form .qf-warm{margin:2px 0 0;text-align:center}
+@media(max-width:860px){.qf{grid-template-columns:1fr;gap:28px;padding-top:56px;padding-bottom:56px}.qf-form{padding:22px;box-shadow:5px 5px 0 var(--ink)}}
+.quiet{border-top:2px solid var(--ink)}
+.quiet p{margin:0;padding:26px 0;font-size:1rem}
+.quiet a{font-weight:700;color:var(--ink)}
+/* === Design v2 (Dec 2026): calmer, premium, simpler. Overrides earlier rules site-wide. === */
+:root{--line:rgba(26,23,20,.12);--soft:0 1px 2px rgba(26,23,20,.06),0 8px 24px rgba(26,23,20,.06)}
+body{font-size:1.0625rem;line-height:1.65}
+h2{letter-spacing:-.01em}
+.eyebrow{font-family:"DM Mono",ui-monospace,monospace;font-weight:500;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--tomato);margin:0 0 14px}
+.dark .eyebrow,.qf-sec .eyebrow{color:inherit}
+/* buttons: ink primary = premium; tomato stays the accent */
+.btn{border-width:1.5px;padding:14px 26px;transition:background .15s,color .15s,border-color .15s}
+.btn-primary{background:var(--ink);border-color:var(--ink);color:var(--flour)}
+.btn-primary:hover{background:var(--tomato);border-color:var(--tomato);color:var(--ink)}
+.btn-ghost{border-color:rgba(26,23,20,.35)}
+.btn-ghost:hover{background:transparent;color:var(--ink);border-color:var(--ink)}
+.dark .btn-primary{background:var(--flour);border-color:var(--flour);color:var(--ink)}
+header{border-bottom:1px solid var(--line);background:var(--flour)}
+/* softer structure */
+.band,.vs,.who,.quiet,.qf-sec{border-top:1px solid var(--line)}
+.ib,.ib.sm,.ib.lg{box-shadow:none;border:1px solid var(--line);background:#fff;border-radius:14px}
+.ib .ic{stroke:var(--ink)}
+input,select,textarea{border:1px solid rgba(26,23,20,.3);border-radius:10px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--tomato);outline-offset:1px;border-color:var(--ink)}
+.vsx,.zone-card,.mock,.uc{border-width:1px!important;box-shadow:var(--soft)}
+.zone-card{border-color:var(--line)}
+/* hero v2 */
+.v2hero{padding-top:72px;padding-bottom:88px}
+.hero.v2hero h1{font-size:clamp(2.3rem,5vw,3.9rem);line-height:1.04;margin-bottom:22px;max-width:13em}
+.hero p.v2lead{font-size:1.2rem;line-height:1.6;max-width:31em;margin:0 0 30px;color:rgba(26,23,20,.85)}
+.v2hero .reass{margin-top:16px}
+/* sections v2 */
+.v2sec{padding:96px 0;border-top:1px solid var(--line)}
+.v2sec.alt{background:#fff}
+.v2sec h2,.v2zone h2{font-size:clamp(1.8rem,3.6vw,2.6rem);margin-bottom:14px}
+.v2sec .lead{max-width:36em;margin:0 0 40px;color:rgba(26,23,20,.8)}
+.actors{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:a}
+.actors li{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px 26px;box-shadow:var(--soft)}
+.actors h3{font-size:1.15rem;margin:20px 0 8px}
+.actors p{margin:0;color:rgba(26,23,20,.8)}
+.paths{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px}
+.path{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink);background:var(--flour);border:1px solid var(--line);border-radius:20px;padding:28px 26px;transition:transform .15s,box-shadow .15s,border-color .15s}
+.path:hover{transform:translateY(-3px);box-shadow:var(--soft);border-color:rgba(26,23,20,.3)}
+.path h3{font-size:1.15rem;margin:16px 0 4px}
+.path p{margin:0 0 14px;color:rgba(26,23,20,.8);flex:1}
+.path-go{font-weight:700;color:var(--ink);text-decoration:underline;text-decoration-color:var(--tomato);text-decoration-thickness:2px;text-underline-offset:4px}
+.commit{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:28px 48px}
+.commit li{display:flex;gap:18px;align-items:flex-start}
+.commit h3{font-size:1.08rem;margin:4px 0 6px}
+.commit p{margin:0;color:rgba(26,23,20,.8)}
+.v2zone{padding-top:96px;padding-bottom:96px;border-top:1px solid var(--line)}
+.v2faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.v2faq details{padding:20px 0}
+.v2faq details p{color:rgba(26,23,20,.8)}
+/* preview form v2: calm ink section instead of loud red */
+.qf-sec{background:var(--ink);color:var(--flour)}
+.qf-sec h2 .dot{color:var(--tomato)}
+.qf-sec .lead{color:rgba(255,249,238,.85)}
+.qf-sec .qf-pts .ic{stroke:var(--tomato)}
+.qf-form{box-shadow:none;border:0;color:var(--ink)}
+.qf-form .btn-primary{background:var(--tomato);border-color:var(--tomato);color:var(--ink)}
+.qf-form .btn-primary:hover{background:var(--ink);border-color:var(--ink);color:var(--flour)}
+/* proof strip v2: light */
+.proof{background:#fff;color:var(--ink);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.proof small{opacity:.7}
+@media(max-width:900px){.actors,.paths{grid-template-columns:1fr}.commit{grid-template-columns:1fr}.v2faq{grid-template-columns:1fr;gap:20px}}
+@media(max-width:640px){.v2sec,.v2zone{padding:64px 0}.v2hero{padding-top:36px;padding-bottom:56px}}
+@media(min-width:861px){.hero.v2hero{grid-template-columns:1.15fr .85fr}}
+.v2zone{border-top:0}
+.v2hero .cta-row{gap:10px}
+.final{background:var(--ink);color:var(--flour);border-top:0}
+.final h2 .dot{color:var(--tomato)}
+.final .btn-primary{background:var(--tomato);border-color:var(--tomato);color:var(--ink)}
+.final .btn-primary:hover{background:var(--flour);border-color:var(--flour);color:var(--ink)}
+.final .btn-ghost{color:var(--flour);border-color:rgba(255,249,238,.5)}

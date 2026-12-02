@@ -1,0 +1,13 @@
+/* BOXAD. pizza box: SVG product illustration (Prochim 33x33x3 cm white box). */
+.pstage{display:grid;place-items:center;min-height:420px;position:relative}
+.pbox{width:min(92%,560px)}
+.pbox-svg{display:block;width:100%;height:auto;overflow:visible}
+.pbox.float .pb-body{animation:pbfloat 8s ease-in-out infinite}
+.pbox.float .pb-shadow{animation:pbshadow 8s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+@keyframes pbfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes pbshadow{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.75;transform:scale(.96)}}
+.pb-print .pp-mid{transition:opacity .6s ease}
+.pb-print .pp-mid.out{opacity:0}
+.x-hero .pb-shadow{fill:rgba(0,0,0,.7)}
+@media(max-width:560px){.pstage{min-height:280px}.pbox{width:100%}}
+@media(prefers-reduced-motion:reduce){.pbox.float .pb-body,.pbox.float .pb-shadow{animation:none}.pb-print .pp-mid{transition:none}}

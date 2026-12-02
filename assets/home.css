@@ -221,3 +221,4 @@
 .h3 header .mnav div a+a{border-top:1px solid rgba(26,23,20,.08)}
 .h3 header nav .mnav div a:last-child{margin-top:8px;border:0;background:var(--tomato);color:#fff;border-radius:999px;text-align:center;padding:12px 16px}
 .h3 header nav .mnav div a:last-child strong{color:#fff!important}
+html{scroll-padding-top:84px}

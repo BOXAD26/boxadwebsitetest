@@ -50,3 +50,36 @@
 .pstage-note{position:absolute;bottom:6px;left:0;right:0;text-align:center;font-family:"DM Mono",monospace;font-size:.72rem;opacity:.5}
 @media(max-width:560px){.pbox{--s:64vw}.pstage{min-height:330px}}
 @media(prefers-reduced-motion:reduce){.pbox.float{animation:none}.pprint .sw{transition:none}}
+/* v2: Prochim 33x33x3 cm white box: four walls, corner vent dimples, side ears */
+.pbox{--h:calc(var(--s)*.095)}
+.pbox>.pfront,.pbox>.pside,.pbox>.pback,.pbox>.pleft{backface-visibility:visible}
+.pbox .ptop{background-color:#fcfcfa;box-shadow:inset 0 0 0 1px rgba(40,40,40,.10),inset 0 0 calc(var(--s)*.07) rgba(90,90,90,.08)}
+.pbox .ptop::before{inset:0;border-radius:3px;box-shadow:none;
+ background:
+  radial-gradient(circle calc(var(--s)*.011) at 6% 6%,rgba(0,0,0,.16) 0 70%,transparent 75%),
+  radial-gradient(circle calc(var(--s)*.011) at 94% 6%,rgba(0,0,0,.16) 0 70%,transparent 75%),
+  radial-gradient(circle calc(var(--s)*.011) at 6% 94%,rgba(0,0,0,.16) 0 70%,transparent 75%),
+  radial-gradient(circle calc(var(--s)*.011) at 94% 94%,rgba(0,0,0,.16) 0 70%,transparent 75%),
+  radial-gradient(circle calc(var(--s)*.009) at 50% 4%,rgba(0,0,0,.12) 0 70%,transparent 75%),
+  radial-gradient(circle calc(var(--s)*.009) at 96% 50%,rgba(0,0,0,.12) 0 70%,transparent 75%),
+  linear-gradient(to right,transparent 2.2%,rgba(0,0,0,.05) 2.4%,transparent 2.8%,transparent 97.2%,rgba(0,0,0,.05) 97.4%,transparent 97.8%)}
+/* walls: white board, lid flap over the wall, corrugated cut edge at the top */
+.pbox .pfront{background:
+  radial-gradient(ellipse calc(var(--s)*.06) calc(var(--h)*.28) at 50% 44%,rgba(0,0,0,.18) 0 90%,transparent 100%),
+  linear-gradient(to bottom,rgba(0,0,0,.10) 0 3%,transparent 3% 44%,rgba(0,0,0,.10) 44% 47%,transparent 47%),
+  linear-gradient(to bottom,#f1f1ee,#e6e6e2)}
+.pbox .pside,.pbox .pleft{top:0;bottom:0;width:var(--h);background:
+  radial-gradient(circle calc(var(--h)*.09) at 50% 22%,rgba(0,0,0,.2) 0 85%,transparent 100%),
+  radial-gradient(circle calc(var(--h)*.09) at 50% 78%,rgba(0,0,0,.2) 0 85%,transparent 100%),
+  linear-gradient(to right,rgba(0,0,0,.10) 0 3%,transparent 3% 44%,rgba(0,0,0,.09) 44% 47%,transparent 47%),
+  linear-gradient(to right,#e9e9e5,#dcdcd7)}
+.pbox .pleft{left:0;right:auto;transform-origin:left;transform:rotateY(-90deg);background:
+  radial-gradient(circle calc(var(--h)*.09) at 50% 22%,rgba(0,0,0,.2) 0 85%,transparent 100%),
+  radial-gradient(circle calc(var(--h)*.09) at 50% 78%,rgba(0,0,0,.2) 0 85%,transparent 100%),
+  linear-gradient(to left,rgba(0,0,0,.10) 0 3%,transparent 3% 44%,rgba(0,0,0,.09) 44% 47%,transparent 47%),
+  linear-gradient(to left,#ececE8,#e0e0db)}
+.pbox .pback{left:0;right:0;top:0;height:var(--h);transform-origin:top;transform:rotateX(90deg);background:linear-gradient(to top,#efefeb,#e3e3de)}
+.pbox .pfront::after,.pbox .pside::after,.pbox .pleft::after{content:"";position:absolute;background:repeating-linear-gradient(90deg,rgba(0,0,0,.10) 0 1px,transparent 1px 3px)}
+.pbox .pfront::after{left:0;right:0;top:0;height:3%}
+.pbox .pside::after,.pbox .pleft::after{top:0;bottom:0;width:3%;background:repeating-linear-gradient(0deg,rgba(0,0,0,.10) 0 1px,transparent 1px 3px)}
+.pbox .pside::after{left:0}.pbox .pleft::after{right:0}

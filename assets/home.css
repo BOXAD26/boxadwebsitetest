@@ -201,5 +201,5 @@
 .x-next .paths{grid-template-columns:repeat(3,1fr)}
 @media(max-width:900px){.x-next .paths{grid-template-columns:1fr}}
 .scene svg{width:86%}
-.scene:last-child svg{width:94%;max-height:88%}
+.scene:last-child svg{width:86%}
 .uc.fit-test{border:1px solid var(--line);box-shadow:var(--soft);border-radius:20px}
